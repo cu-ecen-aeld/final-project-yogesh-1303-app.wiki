@@ -33,7 +33,8 @@ I might use [Raspberry pi SPI hardware hints](https://github.com/cu-ecen-aeld/bu
 
 # Source Code Organization
 Buildroot Repository will be hosted at
-Application Repository will be hosted at 
+
+Application Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app.git
 
 # Schedule Page
 
