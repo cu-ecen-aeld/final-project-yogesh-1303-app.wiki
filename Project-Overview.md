@@ -1,0 +1,27 @@
+# Overview
+The goal of the project is to send an RFID reader data from the server to the client. The RFID reader sends the unique electronic information of a tag when tag is tapped on the reader to the server. The server then sends the information (data) further to the client using the socket. The client matches the information with the saved information and if the match is found, it provides access by displaying "card accepted" on the LCD connected to it through GPIO. If the match is not found, the LCD displays "card invalid". Following is the block schematic diagram of the system:
+
+# Target Build System
+I am using Buildroot for both server and the client as the target build system.
+
+# Hardware Platform
+I am using two Raspberry pi's, one for server and other for client.
+
+# Open Source Project Used
+I am using no open source project as of now.
+
+# Previous Content Used
+I am using socket programming for data transfer between server and the client. Also, I am using buildroot target system. Both of these topics are covered in the course.
+
+# New Content
+I will using SPI for the communication between RFID reader and server so will have to add SPI in the buildroot.
+
+# Shared Material
+I might use [Raspberry pi SPI hardware hints](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#spi)
+
+# Source Code Organization
+Buildroot Repository will be hosted at
+Application Repository will be hosted at 
+
+# Schedule Page
+
