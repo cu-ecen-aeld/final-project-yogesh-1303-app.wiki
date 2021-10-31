@@ -1,6 +1,7 @@
 # Overview
 The goal of the project is to send an RFID reader data from the server to the client. The RFID reader sends the unique electronic information of a tag when tag is tapped on the reader to the server. The server then sends the information (data) further to the client using the socket. The client matches the information with the saved information and if the match is found, it provides access by displaying "card accepted" on the LCD connected to it through GPIO. If the match is not found, the LCD displays "card invalid". Following is the block schematic diagram of the system:
 
+
 # Target Build System
 I am using Buildroot for both server and the client as the target build system.
 
