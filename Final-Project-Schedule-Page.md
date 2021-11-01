@@ -14,10 +14,10 @@
 | ----------------- | ------ | ----- | ---------- |
 | sprint 1          | :x: | Yogesh | [Buildroot setup for server](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-buildroot/issues/1) |
 | sprint 1          | :x: | Yogesh | [Buildroot setup for client](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-buildroot/issues/2) |
-| sprint 1          | :x: | Yogesh | RFID module testing |
+| sprint 1          | :x: | Yogesh | LCD functionality test |
 | sprint 2          | :x: | Yogesh | Client side socket programming |
 | sprint 2          | :x: | Yogesh | Server side socket programing |
-| sprint 3          | :x: | Yogesh | LCD programming
-| sprint 3          | :x: | Yogesh | Integrating the whole system
-| sprint 3          | :x: | Yogesh | final testing and debugging
+| sprint 3          | :x: | Yogesh | RFID functionality test and integration
+| sprint 3          | :x: | Yogesh | LCD integration
+| sprint 3          | :x: | Yogesh | Cleanup
 
