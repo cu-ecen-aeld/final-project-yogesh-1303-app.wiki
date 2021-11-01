@@ -11,6 +11,8 @@ Below is the diagram showing RFID mechanism:
 
 ![](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/blob/main/RFID.png)
 
+The tag sends the unique data in the form of EM waves which are read by the reader.
+
 
 
 # Target Build System
