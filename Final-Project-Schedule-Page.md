@@ -12,12 +12,12 @@
 
 | Target Milestone  | Status | Owner | Issue Link |
 | ----------------- | ------ | ----- | ---------- |
-| sprint 1          | :x: | Yogesh | 
-| sprint 1          | :x: | Yogesh | 
-| sprint 1          | :x: | Yogesh | 
-| sprint 1          | :x: | Yogesh | 
-| sprint 1          | :x: | Yogesh | 
-| sprint 1          | :x: | Yogesh | 
-| sprint 1          | :x: | Yogesh | 
-| sprint 1          | :x: | Yogesh | 
+| sprint 1          | :x: | Yogesh | Buildroot setup for server |
+| sprint 1          | :x: | Yogesh | Buildroot setup for client |
+| sprint 1          | :x: | Yogesh | RFID module testing |
+| sprint 2          | :x: | Yogesh | Client side socket programming |
+| sprint 2          | :x: | Yogesh | Server side socket programing |
+| sprint 3          | :x: | Yogesh | LCD programming
+| sprint 3          | :x: | Yogesh | Integrating the whole system
+| sprint 3          | :x: | Yogesh | final testing and debugging
 
