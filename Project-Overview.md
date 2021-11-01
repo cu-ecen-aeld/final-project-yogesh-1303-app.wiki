@@ -1,7 +1,7 @@
 # Overview
 The goal of the project is to send an Radio Frequency Identification (RFID) reader data from the server to the client. The RFID reader sends the unique electronic information of a tag when tag is tapped on the reader to the server. The server then sends the information (data) further to the client using the socket. The client matches the information with the saved information and if the match is found, it provides access by displaying "card accepted" on the LCD connected to it through GPIO. If the match is not found, the LCD displays "card invalid". Following is the block schematic diagram of the system:
 
-![](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/blob/main/AESD_project_bd.PNG)
+![](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/blob/main/AESD_project_bd_2.PNG)
 
 
 
@@ -26,10 +26,10 @@ I am using no open source project as of now.
 I am using socket programming for data transfer between server and the client. Also, I am using buildroot target system. Both of these topics are covered in the course.
 
 # New Content
-I will using SPI for the communication between RFID reader and server so will have to add SPI in the buildroot.
+I will using I2C for the communication between RFID reader and server so will have to add SPI in the buildroot.
 
 # Shared Material
-I might use [Raspberry pi SPI hardware hints](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#spi)
+I might use [Raspberry pi I2C hardware hints](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)
 
 # Source Code Organization
 Buildroot Repository will be hosted at
