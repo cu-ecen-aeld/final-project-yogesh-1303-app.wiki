@@ -26,7 +26,7 @@ I am using no open source project as of now.
 I am using socket programming for data transfer between server and the client. Also, I am using buildroot target system. Both of these topics are covered in the course. I am also planning to use the sockettest.sh script provided in assignment 5 to test my socket implementation.
 
 # New Content
-I will using I2C for the communication between RFID reader and server so will have to add SPI in the buildroot.
+I will using I2C for the communication between RFID reader and server so will have to enable I2C in the buildroot.
 
 # Shared Material
 I might use [Raspberry pi I2C hardware hints](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)
