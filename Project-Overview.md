@@ -38,5 +38,8 @@ Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-pro
 
 Application Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app.git
 
+# Group Overview
+N/A
+
 # Schedule Page
 [Link to Schedule Page](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/wiki/Final-Project-Schedule-Page)
