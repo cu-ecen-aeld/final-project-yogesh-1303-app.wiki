@@ -23,7 +23,7 @@ I am using two Raspberry pi's, one for server and other for client.
 I am using no open source project as of now.
 
 # Previous Content Used
-I am using socket programming for data transfer between server and the client. Also, I am using buildroot target system. Both of these topics are covered in the course.
+I am using socket programming for data transfer between server and the client. Also, I am using buildroot target system. Both of these topics are covered in the course. I am also planning to use the sockettest.sh script provided in assignment 5 to test my socket implementation.
 
 # New Content
 I will using I2C for the communication between RFID reader and server so will have to add SPI in the buildroot.
