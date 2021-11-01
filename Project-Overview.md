@@ -32,7 +32,7 @@ I will using I2C for the communication between RFID reader and server so will ha
 I might use [Raspberry pi I2C hardware hints](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)
 
 # Source Code Organization
-Buildroot Repository will be hosted at
+Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-yogesh-1303-buildroot.git
 
 Application Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app.git
 
