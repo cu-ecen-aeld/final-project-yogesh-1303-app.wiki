@@ -24,7 +24,7 @@ I am using two Raspberry pi's, one for server and other for client.
 # Open Source Project Used
 I am using no open source project as of now.
 
-# Previous Content Used
+# Previously Discussed Content
 I am using socket programming for data transfer between server and the client. Also, I am using buildroot target system. Both of these topics are covered in the course. I am also planning to use the sockettest.sh script provided in assignment 5 to test my socket implementation.
 
 # New Content
