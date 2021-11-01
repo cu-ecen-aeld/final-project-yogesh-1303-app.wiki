@@ -12,8 +12,8 @@
 
 | Target Milestone  | Status | Owner | Issue Link |
 | ----------------- | ------ | ----- | ---------- |
-| sprint 1          | :x: | Yogesh | Buildroot setup for server |
-| sprint 1          | :x: | Yogesh | Buildroot setup for client |
+| sprint 1          | :x: | Yogesh | [Buildroot setup for server](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-buildroot/issues/1) |
+| sprint 1          | :x: | Yogesh | [Buildroot setup for client](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-buildroot/issues/2) |
 | sprint 1          | :x: | Yogesh | RFID module testing |
 | sprint 2          | :x: | Yogesh | Client side socket programming |
 | sprint 2          | :x: | Yogesh | Server side socket programing |
