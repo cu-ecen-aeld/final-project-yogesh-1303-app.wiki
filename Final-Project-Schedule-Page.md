@@ -12,7 +12,7 @@
 
 | Target Milestone  | Status | Owner | Issue Link |
 | ----------------- | ------ | ----- | ---------- |
-| sprint 1          | :heavy_check_mark: | Yogesh | [Buildroot setup for server](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-buildroot/issues/1) |
+| sprint 1          | :heavy_plus_sign: | Yogesh | [Buildroot setup for server](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-buildroot/issues/1) |
 | sprint 1          | :x: | Yogesh | [Buildroot setup for client](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-buildroot/issues/2) |
 | sprint 2          | :x: | Yogesh | [Server side socket programming](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/issues/2) |
 | sprint 2          | :x: | Yogesh | [Client side socket programing](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/issues/3) |
