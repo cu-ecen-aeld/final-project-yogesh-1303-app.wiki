@@ -31,7 +31,9 @@ I am using socket programming for data transfer between server and the client. A
 I will be using I2C for the communication between RFID reader and server so will have to enable I2C in the buildroot.
 
 # Shared Material
-I might be using [Raspberry pi I2C hardware hints](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)
+I have used [Raspberry pi I2C hardware hints](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c) for enabling I2C on buildroot
+
+I have also used [Rpi Hardware Support Page](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support) for buildroot setup
 
 # Source Code Organization
 Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-yogesh-1303-buildroot.git
