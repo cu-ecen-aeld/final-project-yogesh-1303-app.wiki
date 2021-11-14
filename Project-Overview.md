@@ -22,7 +22,7 @@ I am using Buildroot for both server and the client as the target build system.
 I am using two Raspberry pi's, one for server and other for client.
 
 # Open Source Project Used
-I am using no open source project as of now.
+I am using the Buildroot github repository as a submodule.
 
 # Previously Discussed Content
 I am using socket programming for data transfer between server and the client. Also, I am using buildroot target system. Both of these topics are covered in the course. I am also planning to use the sockettest.sh script provided in assignment 5 to test my socket implementation.
