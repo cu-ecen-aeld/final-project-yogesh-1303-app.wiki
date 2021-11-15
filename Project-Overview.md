@@ -9,7 +9,7 @@ Below is the diagram showing RFID mechanism:
 
 
 
-![](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-buildroot/blob/main/AESD_project_bd_2.PNG)
+![](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-buildroot/blob/main/Functioning-Principle-of-RFID-Device.png)
 
 The tag sends the unique data in the form of EM waves which are read by the reader.
 
