@@ -16,7 +16,7 @@
 | sprint 1          | :heavy_check_mark: | Yogesh | [Buildroot setup for client](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-buildroot/issues/2) |
 | sprint 2          | :heavy_check_mark: | Yogesh | [Server side socket programming](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/issues/2) |
 | sprint 2          | :heavy_check_mark: | Yogesh | [Client side socket programing](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/issues/3) |
-| sprint 3          | :x: | Yogesh | [RFID functionality test](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/issues/4)
+| sprint 3          | :heavy_plus_sign: | Yogesh | [RFID functionality test](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/issues/4)
 | sprint 3          | :x: | Yogesh | [RFID integration](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/issues/7)
 | sprint 3          | :x: | Yogesh | [LCD integration](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/issues/5)
 
