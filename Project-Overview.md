@@ -47,4 +47,4 @@ N/A
 [Link to Schedule Page](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/wiki/Final-Project-Schedule-Page)
 
 # Future Work
-The future work involves completing the blocked issues of lcd and rfid module integration, adding all the files as packages on the buildroot and the final cleanup of the code.
+Cleaning up the code and adding packages.
