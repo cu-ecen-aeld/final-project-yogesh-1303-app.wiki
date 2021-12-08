@@ -51,3 +51,7 @@ N/A
 
 # Future Work
 N/A
+
+# Student Video Demo
+
+[Link to the Demo Outline Page](https://github.com/cu-ecen-aeld/final-project-yogesh-1303-app/wiki/Yogesh's-Final-Project-Video)
