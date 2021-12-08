@@ -36,6 +36,8 @@ I have used [Raspberry pi I2C hardware hints](https://github.com/cu-ecen-aeld/bu
 
 Pn532 Library: https://github.com/soonuse/pn532-lib
 
+WiringPi: https://github.com/WiringPi/WiringPi
+
 I have also used [Rpi Hardware Support Page](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support) for buildroot setup
 
 # Source Code Organization
