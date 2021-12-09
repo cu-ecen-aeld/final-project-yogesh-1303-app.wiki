@@ -6,7 +6,7 @@ This page provides an overview of Yogesh's contribution to AESD final project
 
 The Video Demonstrates:
 
-Video Link: TBD
+[Video Link](https://drive.google.com/file/d/1T5mUo8GQ3G2w0sQvVC03OxtFtn7Hwtwq/view?usp=sharing)
 
 * setup of subsystem 1 (server) - RFID module
 * setup of subsystem 2 (Client) - LCD
